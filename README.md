@@ -26,7 +26,9 @@ LOCKED > ledger > deck. Publish = Mark fires. Repo name is a placeholder — Mar
 
 **Disambiguation:** Bus Talk B (Bing's carrier talk) lives on Free-until-marked-1 — separate talk, separate bus, per TM-010.
 
-## Speaking and current CFP proposals
+## Speaking and current CFP status
 
-- [Venue-specific CFP pitches and local speaking route](cfp/NEXT-ROUND-2026-11-02.md) — two tailored proposals, speaker bio, confirmed source links, and honest evidence gates (prepared 2026-11-02).
-- This repo is a public working source; a drafted or emailed proposal is not a conference acceptance. Source and media rights still need review before each venue.
+- [Venue-specific CFP pitches and local speaking route](cfp/NEXT-ROUND-2026-11-02.md) — two tailored proposals and local-stage route (prepared 2026-11-02).
+- **Checked 2026-11-23:** BSidesSF 2027 and DPE Summit 2027 both show their CFPs closed. DPE says speaker decisions are expected by the end of November. The repo's proposal packet is marked draft/not submitted, and contains no portal receipt; submission and outcome are therefore unverified here.
+- [LinuxFest Northwest 2027 draft](cfp/LFNW-2027.md) — Sessionize lists a January 15, 2027 close at 11:59 p.m. Pacific.
+- This repo is a public working source; a draft is not a submission or conference acceptance. Source and media rights still need review before each venue.
